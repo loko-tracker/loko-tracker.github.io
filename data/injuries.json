@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T04:32:09",
+ "updated_at": "2026-11-29T16:55:36",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -217,6 +217,19 @@
    "found_at": "2026-11-27T17:32:52",
    "first_seen": "2026-11-27T06:08:36",
    "last_seen": "2026-11-27T17:32:49"
+  },
+  {
+   "player": "Шулак Либор",
+   "player_id": 27309,
+   "team": "Адмирал",
+   "team_id": 61,
+   "headline": "Лучший ассистент «Адмирала» Шулак пропустит три недели. Защитник получил травму нижней части тела",
+   "url": "https://www.sports.ru/hockey/1117452218-luchshij-assistent-admirala-shulak-propustit-tri-nedeli-zashhitnik-pol.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-11-29T16:55:36",
+   "first_seen": "2026-11-29T16:55:20",
+   "last_seen": "2026-11-29T16:55:20"
   },
   {
    "player": "Демидов Семён",
