@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T14:04:53",
+ "updated_at": "2026-12-02T19:22:44",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -50,19 +50,6 @@
    "last_seen": "2026-11-19T04:59:35"
   },
   {
-   "player": "Голдобин Николай",
-   "player_id": 29837,
-   "team": "СКА",
-   "team_id": 44,
-   "headline": "Форвард СКА Голдобин сыграет против «Спартака», восстановившись после травмы. Разин заявил: «Хочу, чтобы он раскрылся и максимально реализовал потенциал»",
-   "url": "https://www.sports.ru/hockey/1117431697-forvard-ska-goldobin-sygraet-protiv-spartaka-vosstanovivshis-posle-tra.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-10T16:09:41",
-   "first_seen": "2026-10-20T20:25:13",
-   "last_seen": "2026-11-10T16:09:36"
-  },
-  {
    "player": "Ильенко Артём",
    "player_id": 5835,
    "team": "Авангард",
@@ -110,22 +97,35 @@
    "url": "https://www.sports.ru/hockey/1117454742-kravczov-sygraet-vpervye-v-sezone-posle-razryva-axilla-protiv-lady-for.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-02T14:04:53",
+   "found_at": "2026-12-02T19:22:44",
    "first_seen": "2026-12-02T02:21:32",
-   "last_seen": "2026-12-02T14:04:47"
+   "last_seen": "2026-12-02T19:22:41"
   },
   {
    "player": "Ларионов Игорь",
    "player_id": 31461,
    "team": "СКА",
    "team_id": 44,
-   "headline": "Агент Ларионова-младшего о положении форварда в СКА: «У Игоря травма. Он на больничном до 1 декабря. Вопросов нет»",
-   "url": "https://www.sports.ru/hockey/1117441608-agent-larionova-mladshego-o-polozhenii-forvarda-v-ska-u-igorya-travma-.html",
+   "headline": "Агент Ларионова-младшего: «Контракт со СКА расторгнут по обоюдному согласию. Никаких претензий никто не имеет. Игорю нужно восстановиться после травмы»",
+   "url": "https://www.sports.ru/hockey/1117455620-agent-larionova-mladshego-kontrakt-so-ska-rastorgnut-po-oboyudnomu-sog.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-11-20T16:46:14",
+   "found_at": "2026-12-02T19:22:44",
    "first_seen": "2026-11-19T17:02:09",
-   "last_seen": "2026-11-20T16:46:10"
+   "last_seen": "2026-12-02T19:22:41"
+  },
+  {
+   "player": "Миронов Андрей А.",
+   "player_id": 1144,
+   "team": "Спартак",
+   "team_id": 18,
+   "headline": "Миронов впервые в сезоне не попал в заявку «Спартака» на матч КХЛ. Защитник пропустит игру с «Авангардом»",
+   "url": "https://www.sports.ru/hockey/1117455644-mironov-vpervye-v-sezone-ne-popal-v-zayavku-spartaka-na-match-kxl-zash.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-02T19:22:44",
+   "first_seen": "2026-12-02T19:22:41",
+   "last_seen": "2026-12-02T19:22:41"
   },
   {
    "player": "Овчинников Дмитрий",
