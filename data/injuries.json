@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:21:37",
+ "updated_at": "2026-12-02T14:04:53",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -110,9 +110,9 @@
    "url": "https://www.sports.ru/hockey/1117454742-kravczov-sygraet-vpervye-v-sezone-posle-razryva-axilla-protiv-lady-for.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-02T02:21:37",
+   "found_at": "2026-12-02T14:04:53",
    "first_seen": "2026-12-02T02:21:32",
-   "last_seen": "2026-12-02T02:21:32"
+   "last_seen": "2026-12-02T14:04:47"
   },
   {
    "player": "Ларионов Игорь",
@@ -126,19 +126,6 @@
    "found_at": "2026-11-20T16:46:14",
    "first_seen": "2026-11-19T17:02:09",
    "last_seen": "2026-11-20T16:46:10"
-  },
-  {
-   "player": "Мисюль Даниил",
-   "player_id": 25677,
-   "team": "Локомотив",
-   "team_id": 26,
-   "headline": "Мисюль из «Локомотива» и Пастухов из «Нефтехимика» дисквалифицированы на один матч за драку во время рукопожатия",
-   "url": "https://www.sports.ru/hockey/1117431910-misyul-iz-lokomotiva-i-pastuxov-iz-nefteximika-diskvalificzirovany-na-.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-10T05:53:54",
-   "first_seen": "2026-11-10T01:37:43",
-   "last_seen": "2026-11-10T05:53:50"
   },
   {
    "player": "Овчинников Дмитрий",
@@ -165,19 +152,6 @@
    "found_at": "2026-11-22T03:36:41",
    "first_seen": "2026-11-21T22:37:58",
    "last_seen": "2026-11-22T03:36:36"
-  },
-  {
-   "player": "Пастухов Илья",
-   "player_id": 28277,
-   "team": "Нефтехимик",
-   "team_id": 36,
-   "headline": "Мисюль из «Локомотива» и Пастухов из «Нефтехимика» дисквалифицированы на один матч за драку во время рукопожатия",
-   "url": "https://www.sports.ru/hockey/1117431910-misyul-iz-lokomotiva-i-pastuxov-iz-nefteximika-diskvalificzirovany-na-.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-10T05:53:54",
-   "first_seen": "2026-11-10T01:37:43",
-   "last_seen": "2026-11-10T05:53:50"
   },
   {
    "player": "Ремпал Шелдон",
