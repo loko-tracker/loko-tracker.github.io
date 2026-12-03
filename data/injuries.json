@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T18:13:16",
+ "updated_at": "2026-12-03T23:41:47",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -110,9 +110,9 @@
    "url": "https://www.sports.ru/hockey/1117456623-agent-larionova-mladshego-v-ska-igoryu-meshali-travmy-byl-sloman-palec.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-03T18:13:16",
+   "found_at": "2026-12-03T23:41:47",
    "first_seen": "2026-11-19T17:02:09",
-   "last_seen": "2026-12-03T18:13:13"
+   "last_seen": "2026-12-03T23:41:43"
   },
   {
    "player": "Миронов Андрей А.",
@@ -126,6 +126,19 @@
    "found_at": "2026-12-02T19:22:44",
    "first_seen": "2026-12-02T19:22:41",
    "last_seen": "2026-12-02T19:22:41"
+  },
+  {
+   "player": "Моторыгин Максим",
+   "player_id": 28781,
+   "team": "Динамо М",
+   "team_id": 8,
+   "headline": "Вратарь «Северстали» Самойлов заменит Моторыгина в сборной «Россия 25» на Кубке Первого канала из-за травмы у голкипера «Динамо»",
+   "url": "https://www.sports.ru/hockey/1117456945-samojlov-zamenit-motorygina-v-sbornoj-rossii-25-na-kubke-pervogo-kanal.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-03T23:41:47",
+   "first_seen": "2026-12-03T23:41:43",
+   "last_seen": "2026-12-03T23:41:43"
   },
   {
    "player": "Овчинников Дмитрий",
@@ -165,6 +178,19 @@
    "found_at": "2026-11-19T04:59:40",
    "first_seen": "2026-11-18T16:34:52",
    "last_seen": "2026-11-19T04:59:35"
+  },
+  {
+   "player": "Самойлов Александр",
+   "player_id": 4953,
+   "team": "Северсталь",
+   "team_id": 42,
+   "headline": "Вратарь «Северстали» Самойлов заменит Моторыгина в сборной «Россия 25» на Кубке Первого канала из-за травмы у голкипера «Динамо»",
+   "url": "https://www.sports.ru/hockey/1117456945-samojlov-zamenit-motorygina-v-sbornoj-rossii-25-na-kubke-pervogo-kanal.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-03T23:41:47",
+   "first_seen": "2026-12-03T23:41:43",
+   "last_seen": "2026-12-03T23:41:43"
   },
   {
    "player": "Самонов Александр",
@@ -214,9 +240,9 @@
    "url": "https://www.sports.ru/hockey/1117456304-demidov-ne-nabral-ochkov-v-dvux-matchax-posle-travmy-4-broska-i-2-pote.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-03T18:13:16",
+   "found_at": "2026-12-03T23:41:47",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-03T18:13:13"
+   "last_seen": "2026-12-03T23:41:43"
   },
   {
    "player": "Котляров Илья",
