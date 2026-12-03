@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T19:22:44",
+ "updated_at": "2026-12-03T07:30:09",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -102,19 +102,6 @@
    "last_seen": "2026-12-02T19:22:41"
   },
   {
-   "player": "Ларионов Игорь",
-   "player_id": 31461,
-   "team": "СКА",
-   "team_id": 44,
-   "headline": "Агент Ларионова-младшего: «Контракт со СКА расторгнут по обоюдному согласию. Никаких претензий никто не имеет. Игорю нужно восстановиться после травмы»",
-   "url": "https://www.sports.ru/hockey/1117455620-agent-larionova-mladshego-kontrakt-so-ska-rastorgnut-po-oboyudnomu-sog.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-02T19:22:44",
-   "first_seen": "2026-11-19T17:02:09",
-   "last_seen": "2026-12-02T19:22:41"
-  },
-  {
    "player": "Миронов Андрей А.",
    "player_id": 1144,
    "team": "Спартак",
@@ -210,13 +197,13 @@
    "player_id": 33785,
    "team": "Амур",
    "team_id": 12,
-   "headline": "Демидов провел 1-й матч после травмы. У форварда «Монреаля» 4 броска в створ, 2 промаха, 1 блок и «минус 1» за 18:15 против «Юты»",
-   "url": "https://www.sports.ru/hockey/1117454287-demidov-provel-1-j-match-posle-travmy-u-forvarda-monrealya-4-broska-v-.html",
+   "headline": "Демидов не набрал очков в двух матчах после травмы: 4 броска и 2 потери за 21:47 на льду в игре с «Тампой»",
+   "url": "https://www.sports.ru/hockey/1117456304-demidov-ne-nabral-ochkov-v-dvux-matchax-posle-travmy-4-broska-i-2-pote.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-02T02:21:37",
+   "found_at": "2026-12-03T07:30:09",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-02T02:21:32"
+   "last_seen": "2026-12-03T07:30:05"
   },
   {
    "player": "Котляров Илья",
@@ -230,6 +217,19 @@
    "found_at": "2026-11-19T17:02:13",
    "first_seen": "2026-11-18T16:34:52",
    "last_seen": "2026-11-19T17:02:09"
+  },
+  {
+   "player": "Ларионов Игорь",
+   "player_id": 31461,
+   "team": "СКА",
+   "team_id": 44,
+   "headline": "Агент Ларионова-младшего: «Есть интерес к Игорю из Европы и России. Сейчас главное - восстановиться после травмы, ему вытащили две спицы. Теперь можно тренироваться в полную силу»",
+   "url": "https://www.sports.ru/hockey/1117455889-agent-larionova-mladshego-est-interes-k-igoryu-iz-evropy-i-rossii-sejc.html",
+   "term": null,
+   "confidence": "средняя",
+   "found_at": "2026-12-03T07:30:09",
+   "first_seen": "2026-11-19T17:02:09",
+   "last_seen": "2026-12-03T07:30:05"
   },
   {
    "player": "Марченко Алексей",
