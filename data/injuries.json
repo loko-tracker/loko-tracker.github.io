@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:40:57",
+ "updated_at": "2026-12-05T00:05:47",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -23,19 +23,6 @@
   }
  ],
  "auto": [
-  {
-   "player": "Брики Рональд",
-   "player_id": 49596,
-   "team": "Торпедо",
-   "team_id": 22,
-   "headline": "Форвард ЦСКА Костин дисквалифицирован на один матч после стычки с Брики в игре с «Торпедо». Клим получил 5+20 как агрессор в драке",
-   "url": "https://www.sports.ru/hockey/1117434374-forvard-czska-kostin-diskvalificzirovan-na-odin-match-posle-stychki-s-.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-12T23:14:59",
-   "first_seen": "2026-11-12T16:28:49",
-   "last_seen": "2026-11-12T23:14:55"
-  },
   {
    "player": "Гамзин Дмитрий",
    "player_id": 31781,
@@ -154,6 +141,19 @@
    "last_seen": "2026-11-18T05:34:21"
   },
   {
+   "player": "Орлов Даниил Р.",
+   "player_id": 38151,
+   "team": "Спартак",
+   "team_id": 18,
+   "headline": "Жамнов об обмене со СКА: «Спартаку» был нужен защитник после травмы Орлова. Пришлось пожертвовать Филиным – про него могу сказать только положительные слова»",
+   "url": "https://www.sports.ru/hockey/1117457887-zhamnov-ob-obmene-so-ska-spartaku-byl-nuzhen-zashhitnika-posle-travmy-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-05T00:05:47",
+   "first_seen": "2026-12-05T00:05:42",
+   "last_seen": "2026-12-05T00:05:42"
+  },
+  {
    "player": "Пакетт Седрик",
    "player_id": 35867,
    "team": "Авангард",
@@ -219,6 +219,19 @@
    "last_seen": "2026-11-27T17:32:49"
   },
   {
+   "player": "Филин Егор",
+   "player_id": 18665,
+   "team": "Спартак",
+   "team_id": 18,
+   "headline": "Жамнов об обмене со СКА: «Спартаку» был нужен защитник после травмы Орлова. Пришлось пожертвовать Филиным – про него могу сказать только положительные слова»",
+   "url": "https://www.sports.ru/hockey/1117457887-zhamnov-ob-obmene-so-ska-spartaku-byl-nuzhen-zashhitnika-posle-travmy-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-05T00:05:47",
+   "first_seen": "2026-12-05T00:05:42",
+   "last_seen": "2026-12-05T00:05:42"
+  },
+  {
    "player": "Шулак Либор",
    "player_id": 27309,
    "team": "Адмирал",
@@ -256,6 +269,19 @@
    "found_at": "2026-11-19T17:02:13",
    "first_seen": "2026-11-18T16:34:52",
    "last_seen": "2026-11-19T17:02:09"
+  },
+  {
+   "player": "Ливо Джошуа",
+   "player_id": 41311,
+   "team": "Авангард",
+   "team_id": 10,
+   "headline": "Козлов о травмах Ливо в плей-офф: «Не думаю, что Джош косил. У него действительно были повреждения. Из-за этого не было проблем между игроками «Салавата»",
+   "url": "https://www.sports.ru/hockey/1117457698-kozlov-o-travmax-livo-v-plej-off-ne-dumayu-chto-dzhosh-kosil-u-nego-de.html",
+   "term": null,
+   "confidence": "средняя",
+   "found_at": "2026-12-05T00:05:47",
+   "first_seen": "2026-12-05T00:05:42",
+   "last_seen": "2026-12-05T00:05:42"
   },
   {
    "player": "Марченко Алексей",
