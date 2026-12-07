@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T04:59:57",
+ "updated_at": "2026-12-07T19:32:03",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -23,6 +23,19 @@
   }
  ],
  "auto": [
+  {
+   "player": "Вязовой Семён",
+   "player_id": 31833,
+   "team": "Салават Юлаев",
+   "team_id": 32,
+   "headline": "«Салават Юлаев» поместил Вязового в список травмированных перед Кубком Первого канала",
+   "url": "https://www.sports.ru/hockey/1117461146-salavat-yulaev-pomestil-vyazovogo-v-spisok-travmirovannyx-pered-kubkom.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-07T19:32:03",
+   "first_seen": "2026-12-07T19:31:59",
+   "last_seen": "2026-12-07T19:31:59"
+  },
   {
    "player": "Гамзин Дмитрий",
    "player_id": 31781,
