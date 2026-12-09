@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:01:18",
+ "updated_at": "2026-12-09T21:36:51",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -48,19 +48,6 @@
    "found_at": "2026-11-19T04:59:40",
    "first_seen": "2026-11-18T23:48:38",
    "last_seen": "2026-11-19T04:59:35"
-  },
-  {
-   "player": "Ильенко Артём",
-   "player_id": 5835,
-   "team": "Авангард",
-   "team_id": 10,
-   "headline": "Ильенко пропустит около двух недель из-за травмы. Форвард «Авангарда» повредил колено в матче с «Нефтехимиком»",
-   "url": "https://www.sports.ru/hockey/1117438641-ilenko-propustit-okolo-dvux-nedel-iz-za-travmy-forvard-avangarda.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-17T16:59:31",
-   "first_seen": "2026-11-17T01:26:41",
-   "last_seen": "2026-11-17T16:59:27"
   },
   {
    "player": "Каюмов Артур",
@@ -275,13 +262,13 @@
    "player_id": 33785,
    "team": "Амур",
    "team_id": 12,
-   "headline": "Демидов не набрал очков в трех матчах после травмы: 0 бросков, 1 потеря и 4 силовых за 13:30 на льду в игре с «Флоридой»",
-   "url": "https://www.sports.ru/hockey/1117459457-demidov-ne-nabral-ochkov-v-trex-matchax-posle-travmy.html",
+   "headline": "Демидов не сыграл в матче с «Вегасом». Форвард «Монреаля» пропустил 2-ю игру подряд из-за нераскрытой травмы",
+   "url": "https://www.sports.ru/hockey/1117463061-demidov-ne-sygral-s-vegasom-propustiv-2-j-match-podryad.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-06T23:48:42",
+   "found_at": "2026-12-09T21:36:51",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-06T23:48:39"
+   "last_seen": "2026-12-09T21:36:48"
   },
   {
    "player": "Котляров Илья",
