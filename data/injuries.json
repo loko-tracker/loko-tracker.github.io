@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:26:59",
+ "updated_at": "2026-12-10T12:01:04",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -240,9 +240,9 @@
    "url": "https://www.sports.ru/hockey/1117463061-demidov-ne-sygral-s-vegasom-propustiv-2-j-match-podryad.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-10T06:26:59",
+   "found_at": "2026-12-10T12:01:04",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-10T06:26:54"
+   "last_seen": "2026-12-10T12:00:59"
   },
   {
    "player": "Котляров Илья",
@@ -275,13 +275,13 @@
    "player_id": 1104,
    "team": "Ак Барс",
    "team_id": 40,
-   "headline": "Марченко сыграл впервые за месяц, вернувшись в состав «Торонто» после травмы. У него 1 бросок в створ и 2 промаха за 15:28 против «Бостона»",
-   "url": "https://www.sports.ru/hockey/1117450955-marchenko-sygral-vpervye-za-mesyacz-vernuvshis-v-sostav-toronto-posle-.html",
+   "headline": "Марченко набрал 1 очко в 6 матчах после травмы. У форварда «Торонто» 15 баллов в 20 играх сезона",
+   "url": "https://www.sports.ru/hockey/1117464329-marchenko-nabral-1-ochko-v-6-matchax-posle-travmy-u-forvarda-toronto.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-11-29T04:32:09",
+   "found_at": "2026-12-10T12:01:04",
    "first_seen": "2026-10-27T13:08:58",
-   "last_seen": "2026-11-29T04:32:04"
+   "last_seen": "2026-12-10T12:00:59"
   },
   {
    "player": "Юдин Дмитрий",
