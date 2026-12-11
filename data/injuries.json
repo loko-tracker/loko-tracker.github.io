@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:28:11",
+ "updated_at": "2026-12-11T09:03:04",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -35,19 +35,6 @@
    "found_at": "2026-12-08T19:06:55",
    "first_seen": "2026-12-07T19:31:59",
    "last_seen": "2026-12-08T19:06:51"
-  },
-  {
-   "player": "Гамзин Дмитрий",
-   "player_id": 31781,
-   "team": "ЦСКА",
-   "team_id": 16,
-   "headline": "ЦСКА заменил вратаря из-за травмы в конце 3-го периода. Гамзина увели в радевалку, Самонов вышел вместо него",
-   "url": "https://www.sports.ru/hockey/1117441060-czska-zamenil-vratarya-iz-za-travmy-v-koncze-3-go-perioda-gamzina-uvel.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-19T04:59:40",
-   "first_seen": "2026-11-18T23:48:38",
-   "last_seen": "2026-11-19T04:59:35"
   },
   {
    "player": "Козлов Андрей Е.",
@@ -154,19 +141,6 @@
    "last_seen": "2026-12-06T04:56:40"
   },
   {
-   "player": "Ремпал Шелдон",
-   "player_id": 42379,
-   "team": "Салават Юлаев",
-   "team_id": 32,
-   "headline": "«Салават Юлаев» внес лучшего бомбардира команды Ремпала в список травмированных",
-   "url": "https://www.sports.ru/hockey/1117440486-salavat-yulaev-vnes-luchshego-bombardira-komandy-rempala-v-spisok-trav.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-19T04:59:40",
-   "first_seen": "2026-11-18T16:34:52",
-   "last_seen": "2026-11-19T04:59:35"
-  },
-  {
    "player": "Самойлов Александр",
    "player_id": 4953,
    "team": "Северсталь",
@@ -178,19 +152,6 @@
    "found_at": "2026-12-04T08:40:57",
    "first_seen": "2026-12-03T23:41:43",
    "last_seen": "2026-12-04T08:40:53"
-  },
-  {
-   "player": "Самонов Александр",
-   "player_id": 1965,
-   "team": "ЦСКА",
-   "team_id": 16,
-   "headline": "ЦСКА заменил вратаря из-за травмы в конце 3-го периода. Гамзина увели в радевалку, Самонов вышел вместо него",
-   "url": "https://www.sports.ru/hockey/1117441060-czska-zamenil-vratarya-iz-za-travmy-v-koncze-3-go-perioda-gamzina-uvel.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-19T04:59:40",
-   "first_seen": "2026-11-18T23:48:38",
-   "last_seen": "2026-11-19T04:59:35"
   },
   {
    "player": "Степанов Егор А.",
@@ -279,9 +240,9 @@
    "url": "https://www.sports.ru/hockey/1117464329-marchenko-nabral-1-ochko-v-6-matchax-posle-travmy-u-forvarda-toronto.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-10T23:28:11",
+   "found_at": "2026-12-11T09:03:04",
    "first_seen": "2026-10-27T13:08:58",
-   "last_seen": "2026-12-10T23:28:08"
+   "last_seen": "2026-12-11T09:03:00"
   },
   {
    "player": "Юдин Дмитрий",
