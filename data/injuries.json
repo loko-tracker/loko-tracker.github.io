@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T22:40:50",
+ "updated_at": "2026-12-14T06:57:01",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -84,9 +84,9 @@
    "url": "https://www.sports.ru/hockey/1117469012-trener-kazaxstana-zhajlauov-ob-otsutstvii-liderov-na-kpk.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-13T22:40:50",
+   "found_at": "2026-12-14T06:57:01",
    "first_seen": "2026-12-13T22:40:46",
-   "last_seen": "2026-12-13T22:40:46"
+   "last_seen": "2026-12-14T06:56:57"
   },
   {
    "player": "Кравцов Виталий",
@@ -152,19 +152,6 @@
    "found_at": "2026-12-06T04:56:43",
    "first_seen": "2026-12-05T00:05:42",
    "last_seen": "2026-12-06T04:56:40"
-  },
-  {
-   "player": "Пакетт Седрик",
-   "player_id": 35867,
-   "team": "Авангард",
-   "team_id": 10,
-   "headline": "Пакетт пропустит 5 недель из-за травмы. Форвард «Авангарда» получил повреждение в матче с «Адмиралом» («Сила Спорта»)",
-   "url": "https://www.sports.ru/hockey/1117444264-pakett-propustit-5-nedel-iz-za-travmy-sila-sporta.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-11-22T03:36:41",
-   "first_seen": "2026-11-21T22:37:58",
-   "last_seen": "2026-11-22T03:36:36"
   },
   {
    "player": "Педан Андрей",
