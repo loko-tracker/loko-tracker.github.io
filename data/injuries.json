@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:05:32",
+ "updated_at": "2026-12-16T03:53:00",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -84,9 +84,9 @@
    "url": "https://www.sports.ru/hockey/1117471477-dinamo-vneslo-igumnova-v-spisok-travmirovannyx-30-letnij-forvard-ne-sy.html",
    "term": "до конца 2026",
    "confidence": "высокая",
-   "found_at": "2026-12-15T18:05:32",
+   "found_at": "2026-12-16T03:53:00",
    "first_seen": "2026-12-15T18:05:25",
-   "last_seen": "2026-12-15T18:05:25"
+   "last_seen": "2026-12-16T03:52:55"
   },
   {
    "player": "Комков Денис",
@@ -193,6 +193,19 @@
    "last_seen": "2026-12-06T04:56:40"
   },
   {
+   "player": "Просветов Иван",
+   "player_id": 43579,
+   "team": "Авангард",
+   "team_id": 10,
+   "headline": "Буше о голкиперах «Авангарда»: «У нас выбыли два топовых вратаря. Серебряков плохо себя чувствовал, Просветов, возможно, выбыл на долгий срок. Мы бы заявили вратаря из ВХЛ, но у него нет контракта»",
+   "url": "https://www.sports.ru/hockey/1117471746-bushe-o-golkiperax-avangarda-u-nas-vybyli-dva-topovyx-vratarya-serebry.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-16T03:53:00",
+   "first_seen": "2026-12-16T03:52:55",
+   "last_seen": "2026-12-16T03:52:55"
+  },
+  {
    "player": "Саберзянов Малик",
    "player_id": 50448,
    "team": "Ак Барс",
@@ -217,6 +230,19 @@
    "found_at": "2026-12-04T08:40:57",
    "first_seen": "2026-12-03T23:41:43",
    "last_seen": "2026-12-04T08:40:53"
+  },
+  {
+   "player": "Серебряков Никита",
+   "player_id": 5077,
+   "team": "Авангард",
+   "team_id": 10,
+   "headline": "Буше о голкиперах «Авангарда»: «У нас выбыли два топовых вратаря. Серебряков плохо себя чувствовал, Просветов, возможно, выбыл на долгий срок. Мы бы заявили вратаря из ВХЛ, но у него нет контракта»",
+   "url": "https://www.sports.ru/hockey/1117471746-bushe-o-golkiperax-avangarda-u-nas-vybyli-dva-topovyx-vratarya-serebry.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-16T03:53:00",
+   "first_seen": "2026-12-16T03:52:55",
+   "last_seen": "2026-12-16T03:52:55"
   },
   {
    "player": "Стась Андрей",
