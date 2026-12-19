@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:51:38",
+ "updated_at": "2026-12-19T13:26:24",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -154,6 +154,19 @@
    "last_seen": "2026-12-04T08:40:53"
   },
   {
+   "player": "Маклауд Майкл",
+   "player_id": 42239,
+   "team": "Авангард",
+   "team_id": 10,
+   "headline": "Маклауд не сыграет за «Авангард» в матче с «Трактором» после хита Сапего в игре со СКА. Буше критиковал эпизод, защитник не был удален",
+   "url": "https://www.sports.ru/hockey/1117478724-maklaud-ne-sygraet-za-avangard-v-matche-s-traktorom-posle-xita-sapego-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-19T13:26:24",
+   "first_seen": "2026-12-19T13:26:21",
+   "last_seen": "2026-12-19T13:26:21"
+  },
+  {
    "player": "Меркли Ник",
    "player_id": 35831,
    "team": "Динамо М",
@@ -262,13 +275,13 @@
    "player_id": 40555,
    "team": "Динамо М",
    "team_id": 8,
-   "headline": "Римашевский пропустит остаток сезона из-за травмы. Нападающему «Динамо» предстоит операция (Артур Хайруллин)",
-   "url": "https://www.sports.ru/hockey/1117474545-rimashevskij-propustit-ostatok-sezona-iz-za-travmy-napadayushhemu-dina.html",
-   "term": null,
+   "headline": "Римашевский получил травму, выполняя упражнение в зале без страховки, заявили Шевченко и Филатов. Форвард «Динамо» выбыл на 4-6 месяцев, пройдя повторное КТ из-за дискомфорта в руке",
+   "url": "https://www.sports.ru/hockey/1117478753-rimashevskij-poluchil-travmu-vypolnyaya-uprazhnenie-v-zale-bez-straxov.html",
+   "term": "на 4-6 месяцев",
    "confidence": "высокая",
-   "found_at": "2026-12-18T13:55:50",
+   "found_at": "2026-12-19T13:26:24",
    "first_seen": "2026-12-13T07:48:08",
-   "last_seen": "2026-12-18T13:55:47"
+   "last_seen": "2026-12-19T13:26:21"
   },
   {
    "player": "Саберзянов Малик",
@@ -295,6 +308,19 @@
    "found_at": "2026-12-04T08:40:57",
    "first_seen": "2026-12-03T23:41:43",
    "last_seen": "2026-12-04T08:40:53"
+  },
+  {
+   "player": "Сапего Сергей",
+   "player_id": 32869,
+   "team": "СКА",
+   "team_id": 44,
+   "headline": "Маклауд не сыграет за «Авангард» в матче с «Трактором» после хита Сапего в игре со СКА. Буше критиковал эпизод, защитник не был удален",
+   "url": "https://www.sports.ru/hockey/1117478724-maklaud-ne-sygraet-za-avangard-v-matche-s-traktorom-posle-xita-sapego-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-19T13:26:24",
+   "first_seen": "2026-12-19T13:26:21",
+   "last_seen": "2026-12-19T13:26:21"
   },
   {
    "player": "Серебряков Никита",
@@ -438,19 +464,6 @@
    "found_at": "2026-12-13T11:52:33",
    "first_seen": "2026-12-13T07:48:08",
    "last_seen": "2026-12-13T11:52:30"
-  },
-  {
-   "player": "Юдин Дмитрий",
-   "player_id": 3265,
-   "team": "Автомобилист",
-   "team_id": 56,
-   "headline": "Дронов пропустит Кубок Первого канала из-за повреждения, сообщил Ротенберг. Юдин вызван вместо него",
-   "url": "https://www.sports.ru/hockey/1117449535-dronov-propustit-kubok-pervogo-kanala-iz-za-povrezhdeniya-soobshhil-ro.html",
-   "term": null,
-   "confidence": "средняя",
-   "found_at": "2026-11-27T06:08:40",
-   "first_seen": "2026-11-27T00:49:01",
-   "last_seen": "2026-11-27T06:08:36"
   }
  ]
 }
