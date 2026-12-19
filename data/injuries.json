@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:15:47",
+ "updated_at": "2026-12-20T02:19:13",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -162,9 +162,9 @@
    "url": "https://www.sports.ru/hockey/1117478724-maklaud-ne-sygraet-za-avangard-v-matche-s-traktorom-posle-xita-sapego-.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-19T20:15:47",
+   "found_at": "2026-12-20T02:19:13",
    "first_seen": "2026-12-19T13:26:21",
-   "last_seen": "2026-12-19T20:15:37"
+   "last_seen": "2026-12-20T02:19:09"
   },
   {
    "player": "Меркли Ник",
@@ -318,9 +318,9 @@
    "url": "https://www.sports.ru/hockey/1117478724-maklaud-ne-sygraet-za-avangard-v-matche-s-traktorom-posle-xita-sapego-.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-19T20:15:47",
+   "found_at": "2026-12-20T02:19:13",
    "first_seen": "2026-12-19T13:26:21",
-   "last_seen": "2026-12-19T20:15:37"
+   "last_seen": "2026-12-20T02:19:09"
   },
   {
    "player": "Серебряков Никита",
@@ -379,13 +379,13 @@
    "player_id": 2405,
    "team": "Амур",
    "team_id": 12,
-   "headline": "Кучеров может сыграть против «Калгари» – нападающий «Тампы» пропустил 7 матчей. Василевский не выйдет из-за травмы",
-   "url": "https://www.sports.ru/hockey/1117475276-kucherov-mozhet-sygrat-protiv-kalgari-napadayushhij-tampy-propustil-7-.html",
+   "headline": "Василевский и Хэйгел пропустят матч против «Торонто» из-за травм",
+   "url": "https://www.sports.ru/hockey/1117479627-vasilevskij-i-xejgel-propustyat-match-protiv-toronto-iz-za-travm.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-18T02:48:05",
+   "found_at": "2026-12-20T02:19:13",
    "first_seen": "2026-12-16T09:05:16",
-   "last_seen": "2026-12-18T02:48:00"
+   "last_seen": "2026-12-20T02:19:09"
   },
   {
    "player": "Демидов Семён",
