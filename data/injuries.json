@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:33:34",
+ "updated_at": "2026-12-20T20:29:54",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -23,6 +23,19 @@
   }
  ],
  "auto": [
+  {
+   "player": "Бучельников Дмитрий",
+   "player_id": 36963,
+   "team": "ЦСКА",
+   "team_id": 16,
+   "headline": "Нападающий ЦСКА Бучельников выбыл на полтора месяца из-за травмы («Сила спорта»)",
+   "url": "https://www.sports.ru/hockey/1117481045-23-letnij-napadayushhij-czska-buchelnikov-vybyl-na-poltora-mesyacza-iz.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-20T20:29:54",
+   "first_seen": "2026-12-20T20:29:50",
+   "last_seen": "2026-12-20T20:29:50"
+  },
   {
    "player": "Бывальцев Алексей",
    "player_id": 4749,
@@ -383,9 +396,9 @@
    "url": "https://www.sports.ru/hockey/1117479627-vasilevskij-i-xejgel-propustyat-match-protiv-toronto-iz-za-travm.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-20T13:33:34",
+   "found_at": "2026-12-20T20:29:54",
    "first_seen": "2026-12-16T09:05:16",
-   "last_seen": "2026-12-20T13:33:27"
+   "last_seen": "2026-12-20T20:29:50"
   },
   {
    "player": "Демидов Семён",
@@ -396,9 +409,9 @@
    "url": "https://www.sports.ru/hockey/blogs/3715629.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-20T13:33:34",
+   "found_at": "2026-12-20T20:29:54",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-20T13:33:27"
+   "last_seen": "2026-12-20T20:29:50"
   },
   {
    "player": "Ливо Джошуа",
