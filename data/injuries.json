@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:18:55",
+ "updated_at": "2026-12-22T22:34:49",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -284,6 +284,19 @@
    "last_seen": "2026-12-16T18:44:04"
   },
   {
+   "player": "Радулов Александр ",
+   "player_id": 1348,
+   "team": "Локомотив",
+   "team_id": 26,
+   "headline": "Радулов возобновил тренировки на льду. Форвард «Локомотива» не играл с октября из-за травмы",
+   "url": "https://www.sports.ru/hockey/1117486099-radulov-vozobnovil-trenirovki-na-ldu-forvard-lokomotiva-ne-igral-s-okt.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-22T22:34:49",
+   "first_seen": "2026-12-22T22:34:43",
+   "last_seen": "2026-12-22T22:34:43"
+  },
+  {
    "player": "Римашевский Егор",
    "player_id": 40555,
    "team": "Динамо М",
@@ -396,9 +409,9 @@
    "url": "https://www.sports.ru/hockey/blogs/3715629.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-22T05:20:38",
+   "found_at": "2026-12-22T22:34:49",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-22T05:20:34"
+   "last_seen": "2026-12-22T22:34:43"
   },
   {
    "player": "Ливо Джошуа",
