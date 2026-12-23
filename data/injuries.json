@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:34:49",
+ "updated_at": "2026-12-23T03:39:56",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -23,6 +23,19 @@
   }
  ],
  "auto": [
+  {
+   "player": "Аймурзин Данил",
+   "player_id": 28477,
+   "team": "СКА",
+   "team_id": 44,
+   "headline": "Шайба попала в лицо Педану и Аймурзину в матче с «Торпедо». У игроков СКА шла кровь, Данил получил перелом носа",
+   "url": "https://www.sports.ru/hockey/1117486324-shajba-popala-v-liczo-pedanu-i-ajmurzinu-v-matche-s-torpedo-u-igrokov-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-23T03:39:56",
+   "first_seen": "2026-12-23T03:39:51",
+   "last_seen": "2026-12-23T03:39:51"
+  },
   {
    "player": "Бучельников Дмитрий",
    "player_id": 36963,
@@ -249,13 +262,13 @@
    "player_id": 21937,
    "team": "СКА",
    "team_id": 44,
-   "headline": "Защитник СКА Педан не сыграет с «Автомобилистом» после «-2» в матче с «Металлургом». Разин назвал защитника «пупсиком» из-за гола Ткачева",
-   "url": "https://www.sports.ru/hockey/1117458526-pedan-ne-sygraet-s-avtomobilistom-posle-2-v-matche-s-metallurgom-razin.html",
+   "headline": "Шайба попала в лицо Педану и Аймурзину в матче с «Торпедо». У игроков СКА шла кровь, Данил получил перелом носа",
+   "url": "https://www.sports.ru/hockey/1117486324-shajba-popala-v-liczo-pedanu-i-ajmurzinu-v-matche-s-torpedo-u-igrokov-.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-06T04:56:43",
+   "found_at": "2026-12-23T03:39:56",
    "first_seen": "2026-12-05T16:56:47",
-   "last_seen": "2026-12-06T04:56:40"
+   "last_seen": "2026-12-23T03:39:51"
   },
   {
    "player": "Поляков Матвей",
@@ -292,9 +305,9 @@
    "url": "https://www.sports.ru/hockey/1117486099-radulov-vozobnovil-trenirovki-na-ldu-forvard-lokomotiva-ne-igral-s-okt.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-22T22:34:49",
+   "found_at": "2026-12-23T03:39:56",
    "first_seen": "2026-12-22T22:34:43",
-   "last_seen": "2026-12-22T22:34:43"
+   "last_seen": "2026-12-23T03:39:51"
   },
   {
    "player": "Римашевский Егор",
@@ -409,9 +422,9 @@
    "url": "https://www.sports.ru/hockey/blogs/3715629.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-22T22:34:49",
+   "found_at": "2026-12-23T03:39:56",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-22T22:34:43"
+   "last_seen": "2026-12-23T03:39:51"
   },
   {
    "player": "Ливо Джошуа",
