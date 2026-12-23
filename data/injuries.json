@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T03:39:56",
+ "updated_at": "2026-12-23T14:58:10",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -405,13 +405,13 @@
    "player_id": 2405,
    "team": "Амур",
    "team_id": 12,
-   "headline": "Василевский и Хэйгел пропустят матч против «Торонто» из-за травм",
-   "url": "https://www.sports.ru/hockey/1117479627-vasilevskij-i-xejgel-propustyat-match-protiv-toronto-iz-za-travm.html",
+   "headline": "Василевский отразил 31 из 32 бросков «Сент-Луиса» в 1-м матче после травмы. Вратарь «Тампы» стал 1-й звездой, несмотря на поражение по буллитам",
+   "url": "https://www.sports.ru/hockey/1117486904-vasilevskij-otrazil-31-iz-32-broskov-sent-luisa-v-1-m-matche-posle-tra.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-20T20:29:54",
+   "found_at": "2026-12-23T14:58:10",
    "first_seen": "2026-12-16T09:05:16",
-   "last_seen": "2026-12-20T20:29:50"
+   "last_seen": "2026-12-23T14:58:06"
   },
   {
    "player": "Демидов Семён",
@@ -422,9 +422,9 @@
    "url": "https://www.sports.ru/hockey/blogs/3715629.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-23T03:39:56",
+   "found_at": "2026-12-23T14:58:10",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-23T03:39:51"
+   "last_seen": "2026-12-23T14:58:06"
   },
   {
    "player": "Ливо Джошуа",
