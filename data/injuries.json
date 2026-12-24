@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:01:51",
+ "updated_at": "2026-12-24T22:05:30",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -128,6 +128,19 @@
    "last_seen": "2026-12-16T18:44:04"
   },
   {
+   "player": "Коваленко Николай",
+   "player_id": 16827,
+   "team": "ЦСКА",
+   "team_id": 16,
+   "headline": "ЦСКА внес Коваленко в список травмированных. Форвард пропустит не менее месяца (Артур Хайруллин)",
+   "url": "https://www.sports.ru/hockey/1117494942-czska-vnes-kovalenko-v-spisok-travmirovannyx-forvard-propustit-ne-mene.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-24T22:05:30",
+   "first_seen": "2026-12-24T22:05:26",
+   "last_seen": "2026-12-24T22:05:26"
+  },
+  {
    "player": "Комков Денис",
    "player_id": 32129,
    "team": "Ак Барс",
@@ -149,9 +162,9 @@
    "url": "https://www.sports.ru/hockey/1117488187-kxl-ostavila-bez-izmenenij-nakazanie-komtua-za-draku-s-dinamo-i-oshtra.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-24T15:01:51",
+   "found_at": "2026-12-24T22:05:30",
    "first_seen": "2026-12-23T22:14:42",
-   "last_seen": "2026-12-24T15:01:46"
+   "last_seen": "2026-12-24T22:05:26"
   },
   {
    "player": "Короткий Матвей",
@@ -165,19 +178,6 @@
    "found_at": "2026-12-15T00:52:35",
    "first_seen": "2026-12-13T22:40:46",
    "last_seen": "2026-12-15T00:52:30"
-  },
-  {
-   "player": "Кравцов Виталий",
-   "player_id": 8915,
-   "team": "Трактор",
-   "team_id": 28,
-   "headline": "Кравцов сыграет впервые в сезоне после разрыва ахилла – против «Лады». Форвард «Трактора» заявлен 13-м нападающим",
-   "url": "https://www.sports.ru/hockey/1117454742-kravczov-sygraet-vpervye-v-sezone-posle-razryva-axilla-protiv-lady-for.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-02T19:22:44",
-   "first_seen": "2026-12-02T02:21:32",
-   "last_seen": "2026-12-02T19:22:41"
   },
   {
    "player": "Ларионов Игорь",
@@ -217,19 +217,6 @@
    "found_at": "2026-12-17T21:02:50",
    "first_seen": "2026-12-16T18:44:04",
    "last_seen": "2026-12-17T21:02:45"
-  },
-  {
-   "player": "Миронов Андрей А.",
-   "player_id": 1144,
-   "team": "Спартак",
-   "team_id": 18,
-   "headline": "Миронов впервые в сезоне не попал в заявку «Спартака» на матч КХЛ. Защитник пропустит игру с «Авангардом»",
-   "url": "https://www.sports.ru/hockey/1117455644-mironov-vpervye-v-sezone-ne-popal-v-zayavku-spartaka-na-match-kxl-zash.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-02T19:22:44",
-   "first_seen": "2026-12-02T19:22:41",
-   "last_seen": "2026-12-02T19:22:41"
   },
   {
    "player": "Моторыгин Максим",
@@ -414,6 +401,19 @@
    "last_seen": "2026-12-06T04:56:40"
   },
   {
+   "player": "Хайруллин Марат",
+   "player_id": 5351,
+   "team": "ЦСКА",
+   "team_id": 16,
+   "headline": "ЦСКА внес Коваленко в список травмированных. Форвард пропустит не менее месяца (Артур Хайруллин)",
+   "url": "https://www.sports.ru/hockey/1117494942-czska-vnes-kovalenko-v-spisok-travmirovannyx-forvard-propustit-ne-mene.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-24T22:05:30",
+   "first_seen": "2026-12-24T22:05:26",
+   "last_seen": "2026-12-24T22:05:26"
+  },
+  {
    "player": "Василевский Алексей А.",
    "player_id": 2405,
    "team": "Амур",
@@ -435,9 +435,9 @@
    "url": "https://www.sports.ru/hockey/blogs/3715629.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-24T15:01:51",
+   "found_at": "2026-12-24T22:05:30",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-24T15:01:46"
+   "last_seen": "2026-12-24T22:05:26"
   },
   {
    "player": "Ливо Джошуа",
