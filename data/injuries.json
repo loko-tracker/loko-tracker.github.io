@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:36:47",
+ "updated_at": "2026-12-25T14:55:14",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -35,6 +35,19 @@
    "found_at": "2026-12-23T03:39:56",
    "first_seen": "2026-12-23T03:39:51",
    "last_seen": "2026-12-23T03:39:51"
+  },
+  {
+   "player": "Бишофф Джейк",
+   "player_id": 47219,
+   "team": "Динамо Мн",
+   "team_id": 38,
+   "headline": "Бишофф дисквалифицирован на один матч за удар Полтавчуку в колено. Защитник минского «Динамо» не сыграет с «Северсталью»",
+   "url": "https://www.sports.ru/hockey/1117499820-bishoff-diskvalificzirovan-na-odin-match-za-udar-poltavchuku-v-koleno-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-25T14:55:14",
+   "first_seen": "2026-12-25T14:55:11",
+   "last_seen": "2026-12-25T14:55:11"
   },
   {
    "player": "Бучельников Дмитрий",
@@ -136,9 +149,9 @@
    "url": "https://www.sports.ru/hockey/1117494942-czska-vnes-kovalenko-v-spisok-travmirovannyx-forvard-propustit-ne-mene.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-25T03:36:47",
+   "found_at": "2026-12-25T14:55:14",
    "first_seen": "2026-12-24T22:05:26",
-   "last_seen": "2026-12-25T03:36:42"
+   "last_seen": "2026-12-25T14:55:11"
   },
   {
    "player": "Комков Денис",
@@ -269,6 +282,19 @@
    "found_at": "2026-12-23T03:39:56",
    "first_seen": "2026-12-05T16:56:47",
    "last_seen": "2026-12-23T03:39:51"
+  },
+  {
+   "player": "Полтавчук Никита",
+   "player_id": 47771,
+   "team": "ХК Сочи",
+   "team_id": 113,
+   "headline": "Бишофф дисквалифицирован на один матч за удар Полтавчуку в колено. Защитник минского «Динамо» не сыграет с «Северсталью»",
+   "url": "https://www.sports.ru/hockey/1117499820-bishoff-diskvalificzirovan-na-odin-match-za-udar-poltavchuku-v-koleno-.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-25T14:55:14",
+   "first_seen": "2026-12-25T14:55:11",
+   "last_seen": "2026-12-25T14:55:11"
   },
   {
    "player": "Поляков Матвей",
@@ -409,9 +435,9 @@
    "url": "https://www.sports.ru/hockey/1117494942-czska-vnes-kovalenko-v-spisok-travmirovannyx-forvard-propustit-ne-mene.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-25T03:36:47",
+   "found_at": "2026-12-25T14:55:14",
    "first_seen": "2026-12-24T22:05:26",
-   "last_seen": "2026-12-25T03:36:42"
+   "last_seen": "2026-12-25T14:55:11"
   },
   {
    "player": "Василевский Алексей А.",
