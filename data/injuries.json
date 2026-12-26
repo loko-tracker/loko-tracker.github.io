@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T03:27:07",
+ "updated_at": "2026-12-26T14:24:06",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -45,9 +45,9 @@
    "url": "https://www.sports.ru/hockey/1117499820-bishoff-diskvalificzirovan-na-odin-match-za-udar-poltavchuku-v-koleno-.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-26T03:27:07",
+   "found_at": "2026-12-26T14:24:05",
    "first_seen": "2026-12-25T14:55:11",
-   "last_seen": "2026-12-26T03:27:02"
+   "last_seen": "2026-12-26T14:24:03"
   },
   {
    "player": "Бучельников Дмитрий",
@@ -193,19 +193,6 @@
    "last_seen": "2026-12-15T00:52:30"
   },
   {
-   "player": "Ларионов Игорь",
-   "player_id": 31461,
-   "team": "СКА",
-   "team_id": 44,
-   "headline": "Агент Ларионова-младшего: «В СКА Игорю мешали травмы – был сломан палец, спицу вставляли. Будем рассматривать любые варианты, но для восстановления нужно время»",
-   "url": "https://www.sports.ru/hockey/1117456623-agent-larionova-mladshego-v-ska-igoryu-meshali-travmy-byl-sloman-palec.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-04T08:40:57",
-   "first_seen": "2026-11-19T17:02:09",
-   "last_seen": "2026-12-04T08:40:53"
-  },
-  {
    "player": "Маклауд Майкл",
    "player_id": 42239,
    "team": "Авангард",
@@ -230,19 +217,6 @@
    "found_at": "2026-12-17T21:02:50",
    "first_seen": "2026-12-16T18:44:04",
    "last_seen": "2026-12-17T21:02:45"
-  },
-  {
-   "player": "Моторыгин Максим",
-   "player_id": 28781,
-   "team": "Динамо М",
-   "team_id": 8,
-   "headline": "Вратарь «Северстали» Самойлов заменит Моторыгина в сборной «Россия 25» на Кубке Первого канала из-за травмы у голкипера «Динамо»",
-   "url": "https://www.sports.ru/hockey/1117456945-samojlov-zamenit-motorygina-v-sbornoj-rossii-25-na-kubke-pervogo-kanal.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-04T08:40:57",
-   "first_seen": "2026-12-03T23:41:43",
-   "last_seen": "2026-12-04T08:40:53"
   },
   {
    "player": "Неколенко Архип",
@@ -292,9 +266,9 @@
    "url": "https://www.sports.ru/hockey/1117499820-bishoff-diskvalificzirovan-na-odin-match-za-udar-poltavchuku-v-koleno-.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-26T03:27:07",
+   "found_at": "2026-12-26T14:24:05",
    "first_seen": "2026-12-25T14:55:11",
-   "last_seen": "2026-12-26T03:27:02"
+   "last_seen": "2026-12-26T14:24:03"
   },
   {
    "player": "Поляков Матвей",
@@ -360,19 +334,6 @@
    "found_at": "2026-12-13T11:52:33",
    "first_seen": "2026-12-12T23:19:10",
    "last_seen": "2026-12-13T11:52:30"
-  },
-  {
-   "player": "Самойлов Александр",
-   "player_id": 4953,
-   "team": "Северсталь",
-   "team_id": 42,
-   "headline": "Вратарь «Северстали» Самойлов заменит Моторыгина в сборной «Россия 25» на Кубке Первого канала из-за травмы у голкипера «Динамо»",
-   "url": "https://www.sports.ru/hockey/1117456945-samojlov-zamenit-motorygina-v-sbornoj-rossii-25-na-kubke-pervogo-kanal.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-04T08:40:57",
-   "first_seen": "2026-12-03T23:41:43",
-   "last_seen": "2026-12-04T08:40:53"
   },
   {
    "player": "Сапего Сергей",
@@ -448,9 +409,9 @@
    "url": "https://www.sports.ru/hockey/1117503741-chistyakov-blizok-k-vozvrashheniyu-v-sostav-zashhitnik-avangarda-propu.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-26T03:27:07",
+   "found_at": "2026-12-26T14:24:05",
    "first_seen": "2026-12-26T03:27:02",
-   "last_seen": "2026-12-26T03:27:02"
+   "last_seen": "2026-12-26T14:24:03"
   },
   {
    "player": "Василевский Алексей А.",
@@ -490,6 +451,19 @@
    "found_at": "2026-12-05T23:47:01",
    "first_seen": "2026-12-05T00:05:42",
    "last_seen": "2026-12-05T23:46:57"
+  },
+  {
+   "player": "Люзенков Илья",
+   "player_id": 44443,
+   "team": "Сибирь",
+   "team_id": 24,
+   "headline": "20-летний форвард «Сибири» Люзенков выбыл до конца сезона из-за травмы",
+   "url": "https://www.sports.ru/hockey/1117507401-20-letnij-forvard-sibiri-lyuzenkov-vybyl-do-koncza-sezona-iz-za-travmy.html",
+   "term": "до конца сезона",
+   "confidence": "средняя",
+   "found_at": "2026-12-26T14:24:05",
+   "first_seen": "2026-12-26T14:24:03",
+   "last_seen": "2026-12-26T14:24:03"
   },
   {
    "player": "Марченко Алексей",
