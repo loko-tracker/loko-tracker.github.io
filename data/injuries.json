@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T02:56:28",
+ "updated_at": "2026-12-27T14:34:23",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -490,6 +490,32 @@
    "found_at": "2026-12-17T04:35:22",
    "first_seen": "2026-12-16T18:44:04",
    "last_seen": "2026-12-17T04:35:18"
+  },
+  {
+   "player": "Райлли Уилл",
+   "player_id": 47407,
+   "team": "Спартак",
+   "team_id": 18,
+   "headline": "Фомичев об ударе Сурина клюшкой по голове Райлли: «Думаю, что это дисквалификация как минимум на один матч»",
+   "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
+   "term": null,
+   "confidence": "средняя",
+   "found_at": "2026-12-27T14:34:23",
+   "first_seen": "2026-12-27T14:34:19",
+   "last_seen": "2026-12-27T14:34:19"
+  },
+  {
+   "player": "Сурин Егор",
+   "player_id": 41227,
+   "team": "Локомотив",
+   "team_id": 26,
+   "headline": "Фомичев об ударе Сурина клюшкой по голове Райлли: «Думаю, что это дисквалификация как минимум на один матч»",
+   "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
+   "term": null,
+   "confidence": "средняя",
+   "found_at": "2026-12-27T14:34:23",
+   "first_seen": "2026-12-27T14:34:19",
+   "last_seen": "2026-12-27T14:34:19"
   },
   {
    "player": "Тарасов Максим",
