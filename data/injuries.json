@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:34:23",
+ "updated_at": "2026-12-27T21:13:22",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -431,13 +431,13 @@
    "player_id": 33785,
    "team": "Амур",
    "team_id": 12,
-   "headline": "Так, а что с Демидовым? Собрали все, что известно о его травме",
-   "url": "https://www.sports.ru/hockey/blogs/3715629.html",
+   "headline": "Хатсон о состоянии Демидова после травмы: «Он расстроен и раздражен. Он хочет быть с нами на льду, играть»",
+   "url": "https://www.sports.ru/hockey/1117515942-xatson-o-sostoyanii-demidova-posle-travmy-on-rasstroen-i-razdrazhen-on.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-25T03:36:47",
+   "found_at": "2026-12-27T21:13:22",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-25T03:36:42"
+   "last_seen": "2026-12-27T21:13:17"
   },
   {
    "player": "Ливо Джошуа",
@@ -500,9 +500,9 @@
    "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-27T14:34:23",
+   "found_at": "2026-12-27T21:13:22",
    "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-27T14:34:19"
+   "last_seen": "2026-12-27T21:13:17"
   },
   {
    "player": "Сурин Егор",
@@ -513,9 +513,9 @@
    "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-27T14:34:23",
+   "found_at": "2026-12-27T21:13:22",
    "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-27T14:34:19"
+   "last_seen": "2026-12-27T21:13:17"
   },
   {
    "player": "Тарасов Максим",
