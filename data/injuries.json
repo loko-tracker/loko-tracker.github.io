@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T03:11:56",
+ "updated_at": "2026-12-28T16:49:23",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -232,19 +232,6 @@
    "last_seen": "2026-12-19T02:51:33"
   },
   {
-   "player": "Орлов Даниил Р.",
-   "player_id": 38151,
-   "team": "Спартак",
-   "team_id": 18,
-   "headline": "Жамнов об обмене со СКА: «Спартаку» был нужен защитник после травмы Орлова. Пришлось пожертвовать Филиным – про него могу сказать только положительные слова»",
-   "url": "https://www.sports.ru/hockey/1117457887-zhamnov-ob-obmene-so-ska-spartaku-byl-nuzhen-zashhitnika-posle-travmy-.html",
-   "term": null,
-   "confidence": "высокая",
-   "found_at": "2026-12-06T04:56:43",
-   "first_seen": "2026-12-05T00:05:42",
-   "last_seen": "2026-12-06T04:56:40"
-  },
-  {
    "player": "Педан Андрей",
    "player_id": 21937,
    "team": "СКА",
@@ -310,17 +297,30 @@
    "last_seen": "2026-12-23T03:39:51"
   },
   {
+   "player": "Райлли Уилл",
+   "player_id": 47407,
+   "team": "Спартак",
+   "team_id": 18,
+   "headline": "Сурин избежал дисквалификации за удар клюшкой по голове Райлли. Форвард «Локомотива» оштрафован",
+   "url": "https://www.sports.ru/hockey/1117521310-surin-izbezhal-diskvalifikaczii-za-udar-klyushkoj-po-golove-rajlli-for.html",
+   "term": null,
+   "confidence": "высокая",
+   "found_at": "2026-12-28T16:49:23",
+   "first_seen": "2026-12-27T14:34:19",
+   "last_seen": "2026-12-28T16:49:19"
+  },
+  {
    "player": "Римашевский Егор",
    "player_id": 40555,
    "team": "Динамо М",
    "team_id": 8,
-   "headline": "Римашевский травмировался, выполняя упражнение в зале без страховки, заявили Шевченко и Филатов. Форвард «Динамо» выбыл на 4-6 месяцев",
-   "url": "https://www.sports.ru/hockey/1117478753-rimashevskij-poluchil-travmu-vypolnyaya-uprazhnenie-v-zale-bez-straxov.html",
-   "term": "на 4-6 месяцев",
+   "headline": "Римашевский перенес операцию и внесен в список травмированных «Динамо» до марта. Форвард набрал 13 очков в 15 матчах сезона",
+   "url": "https://www.sports.ru/hockey/1117521803-rimashevskij-perenes-operacziyu-i-vnesen-v-spisok-travmirovannyx.html",
+   "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-19T20:15:47",
+   "found_at": "2026-12-28T16:49:23",
    "first_seen": "2026-12-13T07:48:08",
-   "last_seen": "2026-12-19T20:15:37"
+   "last_seen": "2026-12-28T16:49:19"
   },
   {
    "player": "Саберзянов Малик",
@@ -375,17 +375,17 @@
    "last_seen": "2026-12-12T23:19:10"
   },
   {
-   "player": "Филин Егор",
-   "player_id": 18665,
-   "team": "СКА",
-   "team_id": 44,
-   "headline": "Жамнов об обмене со СКА: «Спартаку» был нужен защитник после травмы Орлова. Пришлось пожертвовать Филиным – про него могу сказать только положительные слова»",
-   "url": "https://www.sports.ru/hockey/1117457887-zhamnov-ob-obmene-so-ska-spartaku-byl-nuzhen-zashhitnika-posle-travmy-.html",
+   "player": "Сурин Егор",
+   "player_id": 41227,
+   "team": "Локомотив",
+   "team_id": 26,
+   "headline": "Сурин избежал дисквалификации за удар клюшкой по голове Райлли. Форвард «Локомотива» оштрафован",
+   "url": "https://www.sports.ru/hockey/1117521310-surin-izbezhal-diskvalifikaczii-za-udar-klyushkoj-po-golove-rajlli-for.html",
    "term": null,
    "confidence": "высокая",
-   "found_at": "2026-12-06T04:56:43",
-   "first_seen": "2026-12-05T00:05:42",
-   "last_seen": "2026-12-06T04:56:40"
+   "found_at": "2026-12-28T16:49:23",
+   "first_seen": "2026-12-27T14:34:19",
+   "last_seen": "2026-12-28T16:49:19"
   },
   {
    "player": "Хайруллин Марат",
@@ -435,9 +435,9 @@
    "url": "https://www.sports.ru/hockey/1117515942-xatson-o-sostoyanii-demidova-posle-travmy-on-rasstroen-i-razdrazhen-on.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-28T03:11:56",
+   "found_at": "2026-12-28T16:49:23",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-28T03:11:51"
+   "last_seen": "2026-12-28T16:49:19"
   },
   {
    "player": "Люзенков Илья",
@@ -477,32 +477,6 @@
    "found_at": "2026-12-17T04:35:22",
    "first_seen": "2026-12-16T18:44:04",
    "last_seen": "2026-12-17T04:35:18"
-  },
-  {
-   "player": "Райлли Уилл",
-   "player_id": 47407,
-   "team": "Спартак",
-   "team_id": 18,
-   "headline": "Фомичев об ударе Сурина клюшкой по голове Райлли: «Думаю, что это дисквалификация как минимум на один матч»",
-   "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
-   "term": null,
-   "confidence": "средняя",
-   "found_at": "2026-12-28T03:11:56",
-   "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-28T03:11:51"
-  },
-  {
-   "player": "Сурин Егор",
-   "player_id": 41227,
-   "team": "Локомотив",
-   "team_id": 26,
-   "headline": "Фомичев об ударе Сурина клюшкой по голове Райлли: «Думаю, что это дисквалификация как минимум на один матч»",
-   "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
-   "term": null,
-   "confidence": "средняя",
-   "found_at": "2026-12-28T03:11:56",
-   "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-28T03:11:51"
   },
   {
    "player": "Тарасов Максим",
