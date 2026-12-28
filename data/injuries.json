@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:13:22",
+ "updated_at": "2026-12-28T03:11:56",
  "manual": [
   {
    "player": "Каюмов Артур",
@@ -435,22 +435,9 @@
    "url": "https://www.sports.ru/hockey/1117515942-xatson-o-sostoyanii-demidova-posle-travmy-on-rasstroen-i-razdrazhen-on.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-27T21:13:22",
+   "found_at": "2026-12-28T03:11:56",
    "first_seen": "2026-11-06T22:38:00",
-   "last_seen": "2026-12-27T21:13:17"
-  },
-  {
-   "player": "Ливо Джошуа",
-   "player_id": 41311,
-   "team": "Авангард",
-   "team_id": 10,
-   "headline": "Козлов о травмах Ливо в плей-офф: «Не думаю, что Джош косил. У него действительно были повреждения. Из-за этого не было проблем между игроками «Салавата»",
-   "url": "https://www.sports.ru/hockey/1117457698-kozlov-o-travmax-livo-v-plej-off-ne-dumayu-chto-dzhosh-kosil-u-nego-de.html",
-   "term": null,
-   "confidence": "средняя",
-   "found_at": "2026-12-05T23:47:01",
-   "first_seen": "2026-12-05T00:05:42",
-   "last_seen": "2026-12-05T23:46:57"
+   "last_seen": "2026-12-28T03:11:51"
   },
   {
    "player": "Люзенков Илья",
@@ -500,9 +487,9 @@
    "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-27T21:13:22",
+   "found_at": "2026-12-28T03:11:56",
    "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-27T21:13:17"
+   "last_seen": "2026-12-28T03:11:51"
   },
   {
    "player": "Сурин Егор",
@@ -513,9 +500,9 @@
    "url": "https://www.sports.ru/hockey/1117512475-fomichev-ob-udare-surina-klyushkoj-po-golove-rajlli-dumayu-chto-eto-di.html",
    "term": null,
    "confidence": "средняя",
-   "found_at": "2026-12-27T21:13:22",
+   "found_at": "2026-12-28T03:11:56",
    "first_seen": "2026-12-27T14:34:19",
-   "last_seen": "2026-12-27T21:13:17"
+   "last_seen": "2026-12-28T03:11:51"
   },
   {
    "player": "Тарасов Максим",
